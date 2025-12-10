@@ -10,6 +10,7 @@ O código-fonte será submetido em breve. Atualmente o projeto está passando po
 - Configuração do `.gitignore` para lidar com bibliotecas externas (APIs e DLLs do **FMOD**). 
 
 ## 🛠️ Dependências e Compilação
+⚠️ **Importante!** 
 Para compilar e executar o projeto, é necessário **baixar e incluir as bibliotecas (DLLs)** do **FMOD Studio API, versão 1.09.09**.
 
 As DLLs necessárias (que podem ser obtidas gratuitamente em [https://www.fmod.com/download](https://www.fmod.com/download)) são:
@@ -25,7 +26,6 @@ Disponibilizar uma base técnica robusta e de código aberto para desenvolvedore
 
 ## Observações
 - A build pode ser encontrada na seção de arquivos deste repositório ou em **Releases**. 
-- As instruções de compilação e execução serão adicionadas junto com o código.  
 
 ### Nota sobre o Áudio (FMOD)
 O FMOD foi escolhido como sistema de áudio devido à **indisponibilidade de um *mixer* estável para a SDL3** no momento do desenvolvimento (o SDL3\_mixer). O FMOD oferece uma **API de áudio gratuita** para projetos independentes de baixo orçamento e demonstra uma solução robusta e de nível industrial para o gerenciamento de som.
