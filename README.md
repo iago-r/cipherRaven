@@ -10,7 +10,7 @@ O código-fonte será submetido em breve. Atualmente o projeto está passando po
 - Configuração do `.gitignore` para lidar com bibliotecas externas (APIs e DLLs do **FMOD**). 
 
 ## 🛠️ Dependências e Compilação
-⚠️ **Importante!** 
+⚠️ **Importante!**  
 Para compilar e executar o projeto, é necessário **baixar e incluir as bibliotecas (DLLs)** do **FMOD Studio API, versão 1.09.09**.
 
 As DLLs necessárias (que podem ser obtidas gratuitamente em [https://www.fmod.com/download](https://www.fmod.com/download)) são:
